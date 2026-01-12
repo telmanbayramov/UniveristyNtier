@@ -1,0 +1,15 @@
+﻿global using System;
+global using System.Collections.Generic;
+global using System.Text;
+global using Core.Entities.Concrete.Auth;
+global using Entities.Concrete;
+global using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.Identity.Client.Extensibility;
+global using Microsoft.AspNetCore.Identity;
+global using Core.DataAccess.Repositories.Concrete.EFCore;
+global using Core.Entities.Abstract;
+global using Entities.Comman;
+global using Core.DataAccess.Repositories.Abstract;
+global using System.Linq.Expressions;
+global using Microsoft.AspNetCore.Identity;
